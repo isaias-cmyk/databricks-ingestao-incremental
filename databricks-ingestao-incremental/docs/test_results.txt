@@ -1,0 +1,34 @@
+test_01_completed (test_decision_engine.DecisionTests.test_01_completed) ... ok
+test_02_identity (test_decision_engine.DecisionTests.test_02_identity) ... ok
+test_03_missing_row (test_decision_engine.DecisionTests.test_03_missing_row) ... ok
+test_04_duplicate (test_decision_engine.DecisionTests.test_04_duplicate) ... ok
+test_05_divergence (test_decision_engine.DecisionTests.test_05_divergence) ... ok
+test_06_wrong_counter (test_decision_engine.DecisionTests.test_06_wrong_counter) ... ok
+test_07_unknown_state (test_decision_engine.DecisionTests.test_07_unknown_state) ... ok
+test_08_dry_run (test_decision_engine.DecisionTests.test_08_dry_run) ... ok
+test_09_review (test_decision_engine.DecisionTests.test_09_review) ... ok
+test_10_missing_evidence (test_decision_engine.DecisionTests.test_10_missing_evidence) ... ok
+test_11_invalid_preflight (test_decision_engine.DecisionTests.test_11_invalid_preflight) ... ok
+test_12_null_counter (test_decision_engine.DecisionTests.test_12_null_counter) ... ok
+test_13_negative_counter (test_decision_engine.DecisionTests.test_13_negative_counter) ... ok
+test_14_string_counter (test_decision_engine.DecisionTests.test_14_string_counter) ... ok
+test_15_conflicting_status (test_decision_engine.DecisionTests.test_15_conflicting_status) ... ok
+test_16_boolean_counter (test_decision_engine.DecisionTests.test_16_boolean_counter) ... ok
+test_17_non_dict_row (test_decision_engine.DecisionTests.test_17_non_dict_row) ... ok
+test_completed (test_executor.ExecutorTests.test_completed) ... ok
+test_preflight_exception (test_executor.ExecutorTests.test_preflight_exception) ... ok
+test_reject_prefight_error (test_executor.ExecutorTests.test_reject_prefight_error) ... ok
+test_reject_reconcile_divergence (test_executor.ExecutorTests.test_reject_reconcile_divergence) ... ok
+test_reject_write_config (test_executor.ExecutorTests.test_reject_write_config) ... ok
+test_case_normalization (test_lineage.LineageTests.test_case_normalization) ... ok
+test_deterministic (test_lineage.LineageTests.test_deterministic) ... ok
+test_hash_change (test_lineage.LineageTests.test_hash_change) ... ok
+test_line_change (test_lineage.LineageTests.test_line_change) ... ok
+test_reject_invalid_hash (test_lineage.LineageTests.test_reject_invalid_hash) ... ok
+test_reject_missing_source (test_lineage.LineageTests.test_reject_missing_source) ... ok
+test_reject_zero_line (test_lineage.LineageTests.test_reject_zero_line) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.001s
+
+OK
