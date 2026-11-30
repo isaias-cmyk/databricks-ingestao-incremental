@@ -1,7 +1,7 @@
 """Integrated Executor V3 tests: injected read-only preflight and collector.
 
 No Spark session, Delta mutations, filesystem writes or Git operations.
-The real Spark contract is validated separately in the user's Databricks lab.
+The real Spark contract is validated separately in the Databricks lab.
 """
 
 import unittest
