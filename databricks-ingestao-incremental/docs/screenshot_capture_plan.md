@@ -131,7 +131,7 @@ Responsável pela verificação: preencher
 **Não criar links ativos enquanto a imagem não existir.** Após seleção, verificação de privacidade e autorização posterior de escrita, usar caminhos relativos como os exemplos abaixo:
 
 ```markdown
-![Executor V3 DRY_RUN result](assets/screenshots/06_executor_integrated.png)
+`![Executor V3 DRY_RUN result](assets/screenshots/06_executor_integrated.png)` *(modelo de referência; imagem ainda não publicada)*
 
 *Figure: V3 executor, step 40.23.66.2, controlled load CARGA_LAB_RECOVERY_V3_001.*
 ```

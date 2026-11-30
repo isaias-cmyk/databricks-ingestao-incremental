@@ -6,7 +6,7 @@
 
 **Code baseline:** [`49eceb979796123c56e6a978fe507ff4c473b6d4`](https://github.com/isaias-cmyk/databricks-ingestao-incremental/commit/49eceb979796123c56e6a978fe507ff4c473b6d4) (published on `main`).  
 **Package metadata:** `medallion-lab-readonly`, version `0.1.0` in `pyproject.toml`. The documentation describes the subsequent V3 module implementation; it does **not** imply a package version change.  
-**Validation:** 121/121 unit tests passed in the user's Databricks session; separate Spark read-only integration reported consistent preliminary evidence for a controlled three-row batch. See the [validation report](docs/validation_report.md).
+**Validation:** 121/121 unit tests passed in my Databricks workspace; separate Spark read-only integration reported consistent preliminary evidence for a controlled three-row batch. See the [validation report](docs/validation_report.md).
 
 ## Why this project exists
 
@@ -58,7 +58,7 @@ The Evidence Collector checks for business-ID reuse across Bronze loads and trea
 
 ## Repository layout
 
-The GitHub repository has an additional top-level directory named `databricks-ingestao-incremental/`. The paths below are relative to **that inner project directory**. This tree represents the reviewed documentation release layout; the pinned code commit predates the documentation update.
+The GitHub repository has an additional top-level directory named `databricks-ingestao-incremental/` (the repository root only holds a short README, the license and `.gitignore`). The paths below are relative to **that inner project directory**. This tree represents the reviewed documentation release layout; the pinned code commit predates the documentation update.
 
 ```text
 README.md
@@ -216,4 +216,4 @@ Documentation describes the pinned code baseline and user-supplied Databricks va
 
 ---
 
-**Evidence scope:** the controlled V3 read-only laboratory scenario was validated using user-reported Databricks output; four integration-related source/test files were published in the pinned code commit. This documentation does not claim automatic recovery or independent verification of production readiness.
+**Evidence scope:** the controlled V3 read-only laboratory scenario was validated using the Databricks notebook output I recorded; four integration-related source/test files were published in the pinned code commit. This documentation does not claim automatic recovery or independent verification of production readiness.

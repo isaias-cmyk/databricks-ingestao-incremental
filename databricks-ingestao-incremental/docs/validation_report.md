@@ -1,6 +1,6 @@
 # Validation Report — Databricks Medallion Read-Only Recovery V3
 
-> **Evidence provenance.** The observations below come from user-reported Databricks execution outputs; the published source baseline was separately inspected in GitHub. This report does not claim independent access to the user's live Databricks tables or logs.
+> **Evidence provenance.** The observations below come from Databricks execution outputs recorded by the author; the published source baseline was separately inspected in GitHub. This report does not claim independent access to the live Databricks tables or logs.
 
 ## 1. Report scope and provenance
 
@@ -18,7 +18,7 @@
 ### Evidence grading
 
 - **GitHub-verified:** the commit exists on `main`; it contains the V3 integrated executor, collector, and their two new unit-test modules, with exactly four changed files. Source-level contracts and paths described here were read from that commit.
-- **Databricks notebook-reported:** the user provided machine-readable JSON showing 121 passing unit tests, a real Spark evaluation of a controlled load, safety counters, and Git stage/push checks. These outputs were not independently fetched from the user's workspace.
+- **Databricks notebook-reported:** the author recorded machine-readable JSON showing 121 passing unit tests, a real Spark evaluation of a controlled load, safety counters, and Git stage/push checks. These outputs were not independently fetched from the workspace.
 - **Not proven:** cross-table transaction identity, original CSV byte-level integrity, production throughput, concurrent writers, deployment automation, or real automatic recovery.
 
 ## 2. Validation objectives and acceptance criteria
@@ -103,7 +103,7 @@ A separate collector-only live Spark run (`40.23.65.8`) reported the same five l
 
 ### Read-only gates
 
-The source code requires `dry_run=True`, checks mode and dependency contracts, and uses `spark_session.table(...).select(...).filter(...).limit(...).collect()` for collection. A failed or ambiguous preflight does not advance to evidence-based completion. The report declares `escritas_delta=0`; the user also reported zero writes in the execution-stage outputs. This does not constitute an independent audit of all possible workspace activity.
+The source code requires `dry_run=True`, checks mode and dependency contracts, and uses `spark_session.table(...).select(...).filter(...).limit(...).collect()` for collection. A failed or ambiguous preflight does not advance to evidence-based completion. The report declares `escritas_delta=0`; the author also recorded zero writes in the execution-stage outputs. This does not constitute an independent audit of all possible workspace activity.
 
 ### Git process
 
